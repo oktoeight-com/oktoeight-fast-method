@@ -1,185 +1,120 @@
 # The FAST Method
 
-The FAST Method is a minimalist protocol for synchronous communication. It operates on the belief that a meeting is not a standard unit of work, but an expensive exception to the rule of written execution.
+FAST prepares a decision meeting before anyone joins it. Use it to test whether synchronous time is necessary, limit the meeting to essential attendees, show its cost, and record what must happen next.
 
-## Core Philosophy
+FAST governs decision meetings of 3 to 7 people. Use written work first, then meet only when the group must choose between defined options.
 
-We believe **"Meetings are the Last Resort."**
+## Use FAST when
 
-While other methods prioritize work or structure requests, FAST governs how we consume collective time. It is built on three Immutable Tenets:
+Use FAST when all of these conditions are true:
 
-1.  **Decisions over Discussion:** If a decision isn't being made, the meeting is a failure. Informational updates belong in writing.
-2.  **Written-First over Real-Time:** Synchronous meetings are a failure of preparation. If the context can be read, it shouldn't be spoken.
-3.  **Calculated over Casual:** Time is a finite asset. A meeting is a financial transaction and an expensive withdrawal from the company's focus bank.
+- 3 to 7 people must make or support one decision.
+- The decision is Yes/No or a choice between named options.
+- A substantive pre-read gives attendees enough information to decide.
+- The meeting can finish in 15 minutes, or in no more than 30 minutes for conflict resolution or a complex decision.
+- The meeting will produce a concrete output with an owner and a deadline.
 
-## Why FAST?
+FAST does not govern 1:1 meetings, social meetings, or creative workshops.
 
-Organizations suffer from Meeting Inflation. FAST acts as a "defensive firewall" for your calendar.
+## The FAST framework
 
-| Approach | Statement | Impact |
-| :--- | :--- | :--- |
-| **The Old Way** | *"Let's jump on a call to figure this out."* | High cost, low prep, vague outcome. |
-| **The FAST Way** | *"Read this proposal, then we meet for 15 minutes to vote Yes/No."* | High prep, low cost, immediate execution. |
+| Step | Rule |
+| --- | --- |
+| **F: Filter** | Invite only essential decision-makers and contributors. Include 3 to 7 people. Record each person's name, role, and hourly rate. |
+| **A: Agenda** | State one Yes/No decision or one choice between named options. Attach a substantive pre-read. |
+| **S: Shorten** | Use 15 minutes by default. Use up to 30 minutes only for conflict resolution or a complex decision. If the meeting needs more time, split the decision or do more asynchronous preparation. |
+| **T: Take Action** | Define the concrete output before the meeting. Record its owner and deadline. |
 
-### vs. The Alternatives
+If anyone has not read the pre-read, use the first 30% of the meeting for silent reading. Nobody talks until everyone has read it.
 
-| Framework | Focus | Blind Spot | FAST Solution |
-| :--- | :--- | :--- | :--- |
-| **Silent Meetings** | Deep Reading | Ignores financial cost of the meeting itself. | Explicit **Cost** metric on invite. |
-| **Lean Coffee** | Democratic Agenda | Agenda created *during* meeting (too late). | Agenda (Pre-read) required *before* invite. |
-| **Status Update** | Information Sharing | Wastes time on non-decisions. | **Written-First** updates; meetings for decisions only. |
+## Required record
 
-## The FAST Framework
+Complete this record before sending an invitation:
 
-FAST stands for **F**ilter, **A**genda, **S**horten, and **T**ake Action. To schedule a meeting, you must satisfy the FAST criteria. If these criteria are not met, the meeting should be declined or canceled.
+```text
+Title:
+Decision: [one Yes/No question or choice between named options]
+Attendees:
+- [name] | [role] | [hourly rate in NOK]
+Duration: [minutes]
+Cost: [calculation and total in NOK]
+Pre-read: [substantive summary or link to substantive content]
+Silent Start: [first 30% for silent reading if anyone has not read; no talking until all have read]
+Output: [concrete artifact or recorded action]
+Owner: [one named person]
+Deadline: [date and time, if time matters]
+```
 
-| Attribute | Question | Focus |
-| :--- | :--- | :--- |
-| **F**ilter | *Who is essential?* | Contributors, deciders, essentials. |
-| **A**genda | *What is the decision?* | Pre-read, silent-start, decision. |
-| **S**horten | *When do we finish?* | Parkinson’s Law, duration, focus. |
-| **T**ake Action | *What is the output?* | Commit-log, owner, date. |
+For an unknown hourly rate, use 1,500 NOK/hour and state that it is the default. Calculate cost as:
 
-## Operating Logic
+`Cost = (Duration / 60) × sum of attendee hourly rates`
 
-FAST relies on specific mechanisms to enforce its philosophy:
+## Apply FAST
 
-1.  **Silent Start Protocol:** If the Pre-read is not completed by all attendees, the first 30% of the meeting is allocated to Silent Reading.
-2.  **Responsibility Model:**
+1. Write the decision as one Yes/No question or one choice between named options.
+2. Prepare the pre-read. Include the relevant facts, options, trade-offs, and recommendation. An attendee must be able to understand the decision without a spoken briefing.
+3. Select 3 to 7 essential attendees. Record each name, role, and hourly rate. State every rate that uses the 1,500 NOK/hour default.
+4. Set the duration. Use 15 minutes unless conflict resolution or a complex decision requires up to 30 minutes.
+5. Calculate and record the total meeting cost in NOK.
+6. Define the output, owner, and deadline before sending the invitation.
+7. At the start, ask whether everyone has read the pre-read. If anyone has not, stop talking and use the first 30% for silent reading. Resume only when everyone has read it.
+8. Make the stated decision. Create the output and confirm its owner and deadline before the meeting ends.
 
-| Role | Responsibility |
-| :--- | :--- |
-| **Contributor** | Preparation, execution, and follow-up. |
-| **Decider** | Review, conflict resolution, and final vote. |
+## Refuse when
 
-3.  **Duration Standards:**
-    *   **Standard:** 15 Minutes (Decision).
-    *   **Extended:** 30 Minutes (Conflict Resolution).
-    *   **Workshops:** 45+ Minutes (Creation only, not discussion).
-4.  **Commit Log:** Every meeting must end with a recorded decision, owner, and date.
+Do not schedule the meeting when any of these conditions apply:
 
-### The FAST Integrity Check
-Before hitting "Send Invite," perform the FAST check:
+| Condition | Asynchronous alternative |
+| --- | --- |
+| The goal is to discuss, align, sync, explore, or brainstorm. | Write the open question, collect comments, and narrow the work to one Yes/No or named-option decision. |
+| The pre-read is absent or does not contain enough information to decide. | Prepare and circulate the facts, options, trade-offs, and recommendation before booking time. |
+| The cost is missing. | Record the rates, apply the stated default to unknown rates, and calculate the cost. |
+| The output is discussion notes. | Define the decision record or other concrete artifact that the meeting must produce. |
+| The owner or deadline is missing. | Assign both in writing before sending the invitation. |
+| More than 7 attendees are required. | Collect wider input in writing, then limit the decision meeting to the essential 3 to 7 people. |
+| The decision needs more than 30 minutes. | Split it into smaller decisions or do more asynchronous preparation. |
 
-* **If the Cost row is empty:** You are spending company money without looking at the price tag.
-* **If the Pre-read is missing:** You are asking people to "watch you think" rather than reviewing your work.
-* **If the Goal is "To discuss":** Cancel the meeting. "Discussing" is not a goal; the goal is "To Decide."
+For a 1:1, social meeting, or creative workshop, do not apply FAST. Use a format that fits that activity.
 
-### Where is the Discussion?
+## Worked example
 
-FAST does not ban discussion; it moves it.
+```text
+Title: Select incident-response platform
+Decision: Choose one option: Renew Atlas or Move to Beacon.
+Attendees:
+- Amina Solberg | Service owner | 1,800 NOK/hour
+- Erik Lund | Security lead | 1,500 NOK/hour (default used because the rate is unknown)
+- Maya Berg | Operations lead | 1,400 NOK/hour
+- Noah Vik | Finance partner | 1,200 NOK/hour
+Duration: 15 minutes
+Cost: (15 / 60) × (1,800 + 1,500 + 1,400 + 1,200)
+      = 0.25 × 5,900
+      = 1,475 NOK
+Pre-read:
+- The Atlas contract expires on 30 September 2026.
+- Renew Atlas costs 280,000 NOK for one year and requires no migration.
+- Atlas does not support the single sign-on control required by 1 November 2026.
+- Move to Beacon costs 320,000 NOK for one year plus 40,000 NOK for migration.
+- Beacon supports the required control. Migration will use 40 engineering hours and can finish by 20 October 2026.
+- The approved budget covers either option. Beacon costs 80,000 NOK more in the first year.
+- Recommendation: Move to Beacon because it meets the required control before the deadline. Accept the higher first-year cost and migration work.
+Silent Start: If anyone has not read, use the first 4.5 minutes for silent reading. No talking until everyone has read.
+Output: Procurement record updated with the selected platform and the reason for the decision.
+Owner: Amina Solberg
+Deadline: 2 September 2026, 16:00
+```
 
-**Discussion occurs in the pre-read artifacts, including documents and discussion threads.**
+The example cost is the price of the meeting, not the price of either platform.
 
-1.  **Async Discussion:** The 24-hour window before the meeting is for "Written Discussion." Attendees should comment, question, and challenge the proposal *before* the synchronous time begins.
-2.  **Synchronous Resolution:** The meeting itself is for **Conflict Resolution**. If a point is debated in the comments and resolved, it does not need airtime. We only speak about the "Sticky Issues" where the written debate ended in a deadlock.
+## Related methods
 
-## Data Structure (The FAST Data Object)
-
-The FAST Method relies on **The FAST Data Object (Invite Object)**. This block must be included in the invite description. If the invite does not contain this valid structure, the invitee is obligated to decline.
-
-> **Note:** "Cost" and financial figures should be calculated using your local currency.
-
-| Attribute | Requirement | Validation Question |
-| :--- | :--- | :--- |
-| **Goal** | Single sentence | What specific decision will we make? |
-| **Cost** | Currency | (Duration/60) * ∑(Attendee Rates) |
-| **Pre-read** | Link / Attachment | Where is the context? (Must be read before joining) |
-| **Output** | Actionable Object | What artifact will exist after this call that didn't exist before? |
-
-## Implementation
-
-The FAST Method is tool-agnostic. It applies to any calendar or communication platform. The key is the **FAST Data Structure**.
-
-### Example 1: Software (Architecture Decision)
-
-**Context:** The team needs to decide whether to migrate the legacy Postgres database to a managed solution or upgrade the self-hosted instance.
-
-**The Invite Description:**
-
-| Attribute | Requirement |
-| :--- | :--- |
-| **Goal** | Decide: Migrate to Relational Database Service (RDS) (Yes/No). |
-| **Cost** | 450 (15min * 6 Engineers @ 300/hr blended) |
-| **Pre-read** | Request for Comments (RFC)-102: Database Migration Strategy (12 mins read) |
-| **Output** | Approved Migration Plan or Rejection with comments in RFC-102. |
-
-### Example 2: Hardware (Capital Expenditure)
-
-**Context:** The manufacturing team needs approval to purchase a new 5-Axis CNC machine to replace the failing unit on Line 4.
-
-**The Invite Description:**
-
-| Attribute | Requirement |
-| :--- | :--- |
-| **Goal** | Approve Purchase Order (PO) #9921 for Haas VF-2 (150,000). |
-| **Cost** | 200 (15min * 1 Project Manager + 4 Senior Engineers) |
-| **Pre-read** | CapEx Justification: Line 4 Replacement (PDF, 4 pages) |
-| **Output** | Signed PO or specific questions for vendor. |
-
-
-
-## Common Questions
-
-*   **"What if I just want to have a meeting?"**
-    *   Then you want to socialize. Schedule a coffee break. Meetings are for work.
-
-*   **"Isn't the 'Silent Start' awkward?"**
-    *   Yes, for the first minute. But it is far less painful than a 30-minute meeting where half the room is bluffing. The social pressure of silence is exactly what ensures the Pre-read gets done next time.
-
-*   **"Why should I not include everyone? I'm worried this is not inclusive."**
-    *   Inclusion in execution is a tax on focus. Inclusion belongs in the "Outcome" (who benefits), not the "Effort" (who sits in the room).
-
-*   **"Important information might not get shared."**
-    *   Information belongs in the Pre-read or the Minutes, not in the spoken airtime of the meeting.
-
-*   **"What about general discussion?"**
-    *   General discussion belongs in the async "Written Discussion" phase. If you need real-time brainstorming, that is a **Workshop**. Workshops are valid but must be labeled as such and explicitly excepted from the 15-minute rule.
-
-*   **"Won't everyone just label their meetings as 'Workshops' to avoid the rules?"**
-    *   A Workshop requires a **tangible output** (e.g., a diagram, a prototype) created *during* the session. "Alignment" is not an output. If one person talks and others listen, it is a presentation (banned). Workshops are for *creation*, not consumption.
-
-*   **"Can I just call someone for a quick chat?"**
-    *   Yes. Two people working together is **Pairing**, not a "Meeting." Pairing to generate work (code, copy, strategy) is highly encouraged. A "Meeting" is when 3+ people pause execution to coordinate. Pairing *is* execution.
-
-*   **"This information is required by many, and I don't know whom."**
-    *   Then post it physically or digitally in a public channel. A meeting is the most expensive way to broadcast information.
-
-*   **"We use our morning standup for team bonding. Should we cancel it?"**
-    *   **Yes, if it is mixed.** FAST forbids "mixed-mode" meetings. When you mix operations with socializing, you do both poorly. Often, these meetings devolve into status reporting to the manager while others zone out until it's their turn.
-    *   **Operations:** Move status updates to async text. They are data.
-    *   **Culture:** Schedule a dedicated "Team Coffee" or "Social Sync" where the *explicit goal* is connection, not work. Disentangle culture from status reporting.
-
-*   **"A remote team member joins meetings they don't need to be in, just to connect. Should I allow it?"**
-    *   **No.** This violates the **Filter** attribute. If they are not essential (Contributor or Decider), their attendance increases the **Cost** of the meeting without adding value.
-    *   **Silence the Noise:** Non-essential attendees often speak just to justify their presence ("Signaling"), which derails the agenda.
-    *   **Separate Social from Signal:** Remote workers often use meetings as a proxy for social interaction. Solve the isolation problem by scheduling dedicated social time (e.g., "Virtual Coffees"), prohibiting mixed-mode meetings where operations and socializing compete.
-
-*   **"What about quarterly reviews or vendor follow-ups?"**
-    *   **Data is a Pre-read:** Deliveries, metrics, and past performance are data. Send them as a report 48 hours in advance. Do not present them.
-    *   **Meeting is for Strategy:** The quarterly session is exclusively for *changing* the plan based on that data. If the review shows everything is perfect and no changes are needed, **cancel the meeting**.
-    *   **Focus on the Delta:** Discuss only the improvements, the new contract terms, or the strategy shift. The "Review" is the homework; the "Meeting" is the negotiation.
-    *   **Relationship vs. Review:** Relationships are built on trust; Reviews are built on data. If the goal is to maintain the relationship, schedule a distinct "Partnership Catch-up" (e.g., lunch). Do not disguise a social check-in as a "Quarterly Business Review." Mixing them dilutes the data and makes the social interaction transactional.
-
-*   **"A colleague needs me last-minute because they lack the answers. Should I join?"**
-    *   **Equip, Don't Attend:** If you join to "save" them, you become a permanent dependency.
-    *   **The FAST Solution:** Ask them to send you the specific questions. Write the answers for *them* to say. This builds their competency and protects your focus.
-    *   **Reject the Urgent:** Lack of preparation on their part does not constitute an emergency on yours.
-
-## Abbreviations
-
-| Abbreviation | Definition |
-|--------------|------------|
-| **FAST** | Filter, Agenda, Shorten, Take Action |
-| **FYI** | For Your Information |
-| **PO** | Purchase Order |
-| **RDS** | Relational Database Service |
-| **RFC** | Request for Comments |
+- [CASE](https://github.com/oktoeight-com/oktoeight-case-method) structures a help, approval, or decision request when work is blocked.
+- [CORE](https://github.com/oktoeight-com/oktoeight-core-method) scopes and prioritizes a proposed project before execution.
 
 ## Contributing
 
-We welcome improvements that align with our minimalist philosophy. Please see [CONTRIBUTING.md](CONTRIBUTING.md) for details on how to propose changes.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for proposal requirements.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+FAST is available under the [MIT License](LICENSE).

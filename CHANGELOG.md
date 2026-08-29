@@ -4,14 +4,16 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-[Unreleased]
+## [Unreleased]
 
-### Added
-- Guidance on separating social and operational meetings to Common Questions.
-- Expanded explanation of "Status Updates" pitfalls (zoning out, reporting to manager).
-- Guidance on remote team members attending unnecessary meetings
-- Guidance on quarterly business reviews and vendor meetings
-- Guidance on 'Rescue Meetings' (Equip vs. Attend)
+## [1.0.0] - 2026-08-29
+
+### Changed
+- Replaced the prior explanatory material with executable rules for decision meetings of 3 to 7 people.
+- Defined one complete meeting record with a decision, attendee roles and rates, duration, cost, pre-read, silent start, output, owner, and deadline.
+- Set a 15-minute default and a 30-minute maximum for conflict resolution or a complex decision.
+- Added refusal conditions and asynchronous alternatives for meetings that are not ready for a decision.
+- Added a complete NOK example with visible cost arithmetic, an unknown-rate default, and a self-contained pre-read.
 
 ## [0.2.0] - 2026-01-04
 
@@ -42,3 +44,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - Implementation examples for Software and Hardware contexts.
 - Common Questions section addressing exclusion, silent starts, and general discussion.
 - Abbreviations section.
+
+[Unreleased]: https://github.com/oktoeight-com/oktoeight-fast-method/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/oktoeight-com/oktoeight-fast-method/compare/v0.2.0...v1.0.0
+[0.2.0]: https://github.com/oktoeight-com/oktoeight-fast-method/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/oktoeight-com/oktoeight-fast-method/releases/tag/v0.1.0
