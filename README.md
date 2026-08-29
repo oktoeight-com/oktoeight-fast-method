@@ -111,6 +111,12 @@ The example cost is the price of the meeting, not the price of either platform.
 - [CASE](https://github.com/oktoeight-com/oktoeight-case-method) structures a help, approval, or decision request when work is blocked.
 - [CORE](https://github.com/oktoeight-com/oktoeight-core-method) scopes and prioritizes a proposed project before execution.
 
+## Agent skill
+
+This repository is also a portable [Agent Skill](https://agentskills.io). To install it, copy or clone this repository into the skills directory used by an Agent Skills-compatible client. Keep the directory name `oktoeight-fast-method` so it matches the skill name in `SKILL.md`.
+
+This skill works alone. To combine methods, install the [CASE Method](https://github.com/oktoeight-com/oktoeight-case-method) and [CORE Method](https://github.com/oktoeight-com/oktoeight-core-method) as sibling skill directories. Each skill routes work to another installed Oktoeight skill only when that method fits better.
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for proposal requirements.
