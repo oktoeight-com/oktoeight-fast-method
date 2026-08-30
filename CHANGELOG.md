@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-08-30
+
+### Changed
+- Made attendee hourly rates and meeting costs currency-neutral. This breaking change requires one declared currency code throughout and removes the 1,500 NOK/hour fallback.
+- Required a documented estimate and its basis when an attendee's hourly rate is unknown. FAST now refuses finalization when the currency is missing, a rate or meeting cost does not use the declared currency, or an unknown rate has no documented estimate and basis.
+- Replaced the NOK worked example with realistic USD values. USD is illustrative, not a default.
+
 ## [1.1.0] - 2026-08-29
 
 ### Added
@@ -50,7 +57,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - Common Questions section addressing exclusion, silent starts, and general discussion.
 - Abbreviations section.
 
-[Unreleased]: https://github.com/oktoeight-com/oktoeight-fast-method/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/oktoeight-com/oktoeight-fast-method/compare/v2.0.0...HEAD
+[2.0.0]: https://github.com/oktoeight-com/oktoeight-fast-method/compare/v1.1.0...v2.0.0
 [1.1.0]: https://github.com/oktoeight-com/oktoeight-fast-method/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/oktoeight-com/oktoeight-fast-method/compare/v0.2.0...v1.0.0
 [0.2.0]: https://github.com/oktoeight-com/oktoeight-fast-method/compare/v0.1.0...v0.2.0

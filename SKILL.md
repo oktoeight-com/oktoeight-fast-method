@@ -26,28 +26,30 @@ Collect these fields before producing the final meeting record:
 
 1. **Title**: the meeting title.
 2. **Decision**: one Yes/No question or one choice between named options.
-3. **Attendees**: 3 to 7 essential decision-makers and contributors. Record each person's name, role, and hourly rate in NOK.
-4. **Duration**: use 15 minutes by default. A conflict-resolution meeting or complex decision can use up to 30 minutes.
-5. **Pre-read**: a substantive summary or a link to substantive content. It must include the relevant facts, options, trade-offs, and recommendation so an attendee can understand the decision without a spoken briefing.
-6. **Output**: the concrete artifact or recorded action that the meeting will produce.
-7. **Owner**: one named person responsible for the output.
-8. **Deadline**: the output deadline. Include the time when it matters.
+3. **Currency**: one clear currency code for all attendee hourly rates and the meeting cost. Do not default the currency.
+4. **Attendees**: 3 to 7 essential decision-makers and contributors. Record each person's name, role, and hourly rate in the declared currency.
+5. **Duration**: use 15 minutes by default. A conflict-resolution meeting or complex decision can use up to 30 minutes.
+6. **Pre-read**: a substantive summary or a link to substantive content. It must include the relevant facts, options, trade-offs, and recommendation so an attendee can understand the decision without a spoken briefing.
+7. **Output**: the concrete artifact or recorded action that the meeting will produce.
+8. **Owner**: one named person responsible for the output.
+9. **Deadline**: the output deadline. Include the time when it matters.
 
-Ask for missing information that cannot be derived from the request. Do not invent attendee names, roles, outputs, owners, deadlines, or pre-read content. If an hourly rate is unknown, use 1,500 NOK/hour and state which rate uses the default.
+Ask for missing information that cannot be derived from the request. Do not invent attendee names, roles, outputs, owners, deadlines, pre-read content, a currency, an hourly-rate estimate, or an estimate's basis. If an hourly rate is unknown, require a documented estimate in the declared currency. Label the rate as an estimate and state its basis.
 
 ## Procedure
 
 1. Confirm that FAST governs the request and apply the conditional routing rules when another method is a better match.
 2. Write the decision as one Yes/No question or one choice between named options.
 3. Check the pre-read. It must contain enough information to decide, including the relevant facts, options, trade-offs, and recommendation.
-4. Select only the essential attendees. Include 3 to 7 people and record each name, role, and hourly rate.
-5. Set the duration to 15 minutes unless conflict resolution or a complex decision requires more time. Never exceed 30 minutes. If more time is needed, split the decision or require more asynchronous preparation.
-6. Calculate the meeting cost in NOK as specified below.
-7. Define the concrete output, one owner, and a deadline before any invitation is sent.
-8. Run every refusal check. If one or more checks fail, follow the refusal behavior instead of producing the meeting record.
-9. If all checks pass, produce exactly one complete meeting record in the output format below.
-10. At the meeting start, ask whether everyone has read the pre-read. If anyone has not, stop talking and use the first 30% of the meeting for silent reading. Resume only when everyone has read it.
-11. Make the stated decision. Create the output and confirm its owner and deadline before the meeting ends.
+4. Declare one clear currency code for all attendee hourly rates and the meeting cost. Do not default the currency.
+5. Select only the essential attendees. Include 3 to 7 people and record each name, role, and hourly rate in the declared currency. For an unknown rate, require a documented estimate with its basis. Label the rate as an estimate. Do not invent it.
+6. Set the duration to 15 minutes unless conflict resolution or a complex decision requires more time. Never exceed 30 minutes. If more time is needed, split the decision or require more asynchronous preparation.
+7. Calculate the meeting cost in the declared currency as specified below.
+8. Define the concrete output, one owner, and a deadline before any invitation is sent.
+9. Run every refusal check. If one or more checks fail, follow the refusal behavior instead of producing the meeting record.
+10. If all checks pass, produce exactly one complete meeting record in the output format below.
+11. At the meeting start, ask whether everyone has read the pre-read. If anyone has not, stop talking and use the first 30% of the meeting for silent reading. Resume only when everyone has read it.
+12. Make the stated decision. Create the output and confirm its owner and deadline before the meeting ends.
 
 ## Cost calculation
 
@@ -57,18 +59,19 @@ Use this formula exactly:
 
 Calculate the cost as follows:
 
-1. Replace each unknown hourly rate with 1,500 NOK/hour and label it as the default.
-2. Add all attendee hourly rates.
-3. Divide the duration in minutes by 60.
-4. Multiply the duration fraction by the rate total.
-5. Show the calculation and the total in NOK in the meeting record.
+1. Confirm that one clear currency code is declared for all attendee hourly rates and the meeting cost. Do not default the currency.
+2. For an unknown hourly rate, require a documented estimate in the declared currency. Label the rate as an estimate and state its basis. Do not invent the estimate or its basis.
+3. Add all attendee hourly rates.
+4. Divide the duration in minutes by 60.
+5. Multiply the duration fraction by the rate total.
+6. Show the calculation and the total with the declared currency code in the meeting record.
 
-Example arithmetic for a 15-minute meeting with hourly rates of 1,800, 1,500, 1,400, and 1,200 NOK is:
+This example uses USD for illustration. USD is not the default. FAST accepts any clearly declared currency when all attendee rates and the meeting cost use it consistently. The 160 USD/hour rate is an estimate based on Finance's loaded hourly cost for the Security Lead job level.
 
 ```text
-(15 / 60) × (1,800 + 1,500 + 1,400 + 1,200)
-= 0.25 × 5,900
-= 1,475 NOK
+(15 / 60) × (180 + 160 + 150 + 130)
+= 0.25 × 620
+= 155 USD
 ```
 
 The cost is the price of the meeting, not the price of the decision's subject.
@@ -83,13 +86,16 @@ Nobody talks until everyone has read the pre-read. For a 15-minute meeting, the 
 
 ## Refusal behavior
 
-Do not schedule the meeting or produce the final meeting record when any of these conditions apply:
+Do not schedule the meeting or finalize the meeting record when any of these conditions apply:
 
 | Condition | Required asynchronous alternative |
 | --- | --- |
 | The goal is to discuss, align, sync, explore, or brainstorm. | Write the open question, collect comments, and narrow the work to one Yes/No or named-option decision. |
 | The pre-read is absent or does not contain enough information to decide. | Prepare and circulate the facts, options, trade-offs, and recommendation before booking time. |
-| The cost is missing. | Record the rates, apply the 1,500 NOK/hour default to unknown rates, and calculate the cost. |
+| The currency is missing. | Declare one clear currency code for all attendee hourly rates and the meeting cost. |
+| An attendee hourly rate or the meeting cost does not use the declared currency. | Restate every rate and the meeting cost in the declared currency before finalizing the record. |
+| An hourly rate is unknown and has no documented estimate with its basis. | Obtain an estimate in the declared currency, label it as an estimate, and record its basis. |
+| The cost is missing. | Record the rates and calculate the cost in the declared currency. |
 | The output is discussion notes. | Define the decision record or other concrete artifact that the meeting must produce. |
 | The owner or deadline is missing. | Assign both in writing before sending the invitation. |
 | More than 7 attendees are required. | Collect wider input in writing, then limit the decision meeting to the essential 3 to 7 people. |
@@ -104,10 +110,11 @@ When all conditions pass, return one complete record in this format:
 ```text
 Title: [meeting title]
 Decision: [one Yes/No question or choice between named options]
+Currency: [one clear currency code for all attendee rates and the meeting cost]
 Attendees:
-- [name] | [role] | [hourly rate in NOK, with default identified when used]
+- [name] | [role] | [hourly rate in the declared currency; label an estimate and state its basis]
 Duration: [minutes]
-Cost: [calculation and total in NOK]
+Cost: [calculation and total in the declared currency]
 Pre-read: [substantive summary or link to substantive content]
 Silent Start: [first 30% and calculated minutes for silent reading if anyone has not read; no talking until all have read]
 Output: [concrete artifact or recorded action]
@@ -115,7 +122,7 @@ Owner: [one named person]
 Deadline: [date and time, if time matters]
 ```
 
-Do not replace required fields with placeholders in the final record. Do not claim the meeting is ready until the decision, attendee count, duration, cost, substantive pre-read, output, owner, and deadline all pass the checks.
+Do not replace required fields with placeholders in the final record. Do not claim the meeting is ready until the decision, attendee count, declared currency, hourly rates, duration, cost, substantive pre-read, output, owner, and deadline all pass the checks.
 
 ## Conditional routing
 
