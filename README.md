@@ -21,14 +21,14 @@ FAST does not govern 1:1 meetings, social meetings, or creative workshops.
 
 | Step | Rule |
 | --- | --- |
-| **F — Filter** | Invite only essential decision-makers and contributors. Include 3 to 7 people. Name one attendee as the Decider. Record each person's name, role, and hourly rate. Declare one currency code for all attendee rates and the meeting cost. |
+| **F — Filter** | Invite only the Decider and essential contributors. Include 3 to 7 people. Name one attendee as the Decider. Record each person's name, role, and hourly rate. Declare one currency code for all attendee rates and the meeting cost. |
 | **A — Agenda** | State one Yes/No decision or one choice between named options. Attach a substantive pre-read that attendees can read within the Silent Start. |
 | **S — Shorten** | Use 15 minutes by default. Use up to 30 minutes only for conflict resolution or a complex decision. If the meeting needs more time, split the decision or do more asynchronous preparation. |
 | **T — Take Action** | Define the concrete output before the meeting. It records the decision and its reason. Record its owner and deadline. |
 
-If anyone has not read the pre-read, use the first 30% of the meeting for silent reading. Nobody talks until everyone has read it.
+If anyone has not read the pre-read, use the first 30% of the meeting, the Silent Start, for silent reading. Nobody talks until everyone has read it.
 
-The Decider decides after hearing the attendees. FAST requires no vote and no consensus. Attendees who disagree say so, then commit to the decision.
+The Decider decides after hearing the attendees. Do not put the decision to a vote or wait for consensus. Attendees who disagree say so, then commit to the decision.
 
 ## Required record
 
@@ -45,7 +45,7 @@ Duration: [minutes]
 Cost: [calculation and total in the declared currency]
 Pre-read: [substantive summary or link to substantive content]
 Silent Start: [first 30% and calculated minutes for silent reading if anyone has not read; no talking until all have read]
-Output: [concrete artifact or recorded action]
+Output: [concrete artifact or recorded action that records the decision and its reason]
 Owner: [one named person]
 Deadline: [date, and time of day when it matters]
 ```
@@ -59,14 +59,14 @@ Calculate cost as:
 ## Apply FAST
 
 1. Write the decision as one Yes/No question or one choice between named options.
-2. Prepare the pre-read. Include the relevant facts, options, trade-offs, and recommendation. An attendee must be able to understand the decision without a spoken briefing.
+2. Prepare the pre-read. Include the relevant facts, options, trade-offs, and recommendation. An attendee must be able to understand the decision without a spoken briefing and read the pre-read within the Silent Start.
 3. Declare one clear currency code for all attendee hourly rates and the meeting cost. Do not default the currency.
 4. Select 3 to 7 essential attendees and name one of them as the Decider. Record each name, role, and hourly rate in the declared currency. For an unknown rate, require a documented estimate with its basis. Label the rate as an estimate. Do not invent it.
 5. Set the duration. Use 15 minutes unless conflict resolution or a complex decision requires up to 30 minutes.
 6. Calculate and record the total meeting cost in the declared currency.
 7. Define the output, owner, and deadline before sending the invitation. The output records the decision and its reason.
 8. At the start, ask whether everyone has read the pre-read. If anyone has not, stop talking and use the first 30% for silent reading. Resume only when everyone has read it.
-9. The Decider makes the stated decision after hearing the attendees. Create the output and confirm its owner and deadline before the meeting ends. If the Decider cannot decide, record the missing fact, who supplies it in writing and by when, and when the Decider will decide in writing. Do not book another meeting on the same pre-read.
+9. The Decider makes the stated decision after hearing the attendees. Record the decision and its reason in the output. If a missing fact prevents the decision, record in the output the missing fact, who supplies it in writing and by when, and when the Decider will decide in writing. Do not book another meeting on the same pre-read. Confirm the output owner and deadline before the meeting ends.
 
 ## Refuse when
 
@@ -82,7 +82,7 @@ Do not schedule the meeting or finalize the meeting record when any of these con
 | An hourly rate is unknown and has no documented estimate with its basis. | Obtain an estimate in the declared currency, label it as an estimate, and record its basis. |
 | The cost is missing. | Record the rates and calculate the cost in the declared currency. |
 | The output is discussion notes. | Define the decision record or other concrete artifact that the meeting must produce. |
-| The Decider, owner, or deadline is missing. | Name each in writing before sending the invitation. |
+| The Decider, owner, or deadline is missing, or the Decider is not an attendee. | Name each in writing before sending the invitation. |
 | More than 7 attendees are required. | Collect wider input in writing, then limit the decision meeting to the essential 3 to 7 people. |
 | The decision needs more than 30 minutes. | Split it into smaller decisions or do more asynchronous preparation. |
 

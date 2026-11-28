@@ -7,12 +7,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 ## [Unreleased]
 
 ### Added
-- Every decision meeting names one Decider, who decides after hearing the attendees. FAST requires no vote and no consensus.
-- A rule for a meeting that does not decide: record the missing fact, who supplies it, and when the Decider will decide in writing, without booking another meeting on the same pre-read.
-- The pre-read must be readable within the Silent Start, and the output records the decision and its reason.
+- A required Decider in the record: one attendee who decides after hearing the others. The decision is not put to a vote or left to consensus, and attendees who disagree say so, then commit.
+- A rule for a meeting where a missing fact prevents the decision: record the missing fact, who supplies it in writing and by when, and when the Decider will decide in writing. Do not book another meeting on the same pre-read.
+- Refusal conditions for a missing Decider, a Decider who is not an attendee, and a pre-read that cannot be read within the Silent Start.
 
 ### Changed
+- The output now records the decision and its reason.
 - The worked example names Amina Solberg as the Decider.
+
+### Upgrade
+- A 1.2.0 meeting record becomes valid by naming one attendee as the Decider.
 
 ## [1.2.0] - 2026-11-28
 
