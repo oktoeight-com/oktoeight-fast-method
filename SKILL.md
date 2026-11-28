@@ -36,21 +36,6 @@ Collect these fields before producing the final meeting record:
 
 Ask for missing information that cannot be derived from the request. Do not invent attendee names, roles, outputs, owners, deadlines, pre-read content, a currency, an hourly-rate estimate, or an estimate's basis. If an hourly rate is unknown, require a documented estimate in the declared currency. Label the rate as an estimate and state its basis.
 
-## Procedure
-
-1. Confirm that FAST governs the request and apply the conditional routing rules when another method is a better match.
-2. Write the decision as one Yes/No question or one choice between named options.
-3. Check the pre-read. It must contain enough information to decide, including the relevant facts, options, trade-offs, and recommendation.
-4. Declare one clear currency code for all attendee hourly rates and the meeting cost. Do not default the currency.
-5. Select only the essential attendees. Include 3 to 7 people and record each name, role, and hourly rate in the declared currency. For an unknown rate, require a documented estimate with its basis. Label the rate as an estimate. Do not invent it.
-6. Set the duration to 15 minutes unless conflict resolution or a complex decision requires more time. Never exceed 30 minutes. If more time is needed, split the decision or require more asynchronous preparation.
-7. Calculate the meeting cost in the declared currency as specified below.
-8. Define the concrete output, one owner, and a deadline before any invitation is sent.
-9. Run every refusal check. If one or more checks fail, follow the refusal behavior instead of producing the meeting record.
-10. If all checks pass, produce exactly one complete meeting record in the output format below.
-11. At the meeting start, ask whether everyone has read the pre-read. If anyone has not, stop talking and use the first 30% of the meeting for silent reading. Resume only when everyone has read it.
-12. Make the stated decision. Create the output and confirm its owner and deadline before the meeting ends.
-
 ## Cost calculation
 
 Use this formula exactly:
@@ -83,6 +68,21 @@ If anyone has not read the pre-read, allocate the first 30% of the meeting to si
 `Silent Start minutes = Duration × 0.30`
 
 Nobody talks until everyone has read the pre-read. For a 15-minute meeting, the Silent Start is 4.5 minutes.
+
+## Procedure
+
+1. Confirm that FAST governs the request and apply the conditional routing rules when another method is a better match.
+2. Write the decision as one Yes/No question or one choice between named options.
+3. Check the pre-read. It must contain enough information to decide, including the relevant facts, options, trade-offs, and recommendation.
+4. Declare one clear currency code for all attendee hourly rates and the meeting cost. Do not default the currency.
+5. Select only the essential attendees. Include 3 to 7 people and record each name, role, and hourly rate in the declared currency. For an unknown rate, require a documented estimate with its basis. Label the rate as an estimate. Do not invent it.
+6. Set the duration to 15 minutes unless conflict resolution or a complex decision requires more time. Never exceed 30 minutes. If more time is needed, split the decision or require more asynchronous preparation.
+7. Calculate the meeting cost in the declared currency as specified below.
+8. Define the concrete output, one owner, and a deadline before any invitation is sent.
+9. Run every refusal check. If one or more checks fail, follow the refusal behavior instead of producing the meeting record.
+10. If all checks pass, produce exactly one complete meeting record in the output format below.
+11. At the meeting start, ask whether everyone has read the pre-read. If anyone has not, stop talking and use the first 30% of the meeting for silent reading. Resume only when everyone has read it.
+12. Make the stated decision. Create the output and confirm its owner and deadline before the meeting ends.
 
 ## Refusal behavior
 
@@ -126,8 +126,11 @@ Do not replace required fields with placeholders in the final record. Do not cla
 
 ## Conditional routing
 
-Route by the user's primary need, but do not require another skill:
+FAST is complete without any other skill. Never require a sibling skill to prepare a FAST meeting record.
 
-- If the user needs to structure a help, approval, or decision request because work is blocked, use `oktoeight-case-method` if it is installed.
-- If the user needs to scope and prioritize a proposed project before execution, use `oktoeight-core-method` if it is installed.
-- If the named skill is not installed, do not attempt to invoke it. Continue with FAST if the request is within FAST's scope. Otherwise, explain why FAST does not apply and describe the suitable method in plain terms.
+Route work to another installed Oktoeight skill only when its method fits the user's need better:
+
+- If the user needs to structure a help, approval, or decision request because work is blocked, use `oktoeight-case-method`.
+- If the user needs to scope, score, or prioritize a proposed project, use `oktoeight-core-method`.
+
+If the better-fitting skill is not installed, do not pretend to run it or invent its output. Complete the FAST work that is in scope. Otherwise, explain why FAST does not apply and name the better-fitting method.

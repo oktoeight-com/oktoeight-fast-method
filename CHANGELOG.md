@@ -6,6 +6,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
+### Changed
+- Moved the Cost calculation and Silent Start sections before the Procedure in the Agent Skill, as CORE and CASE define their rules before their procedures.
+- The README record template now asks for the calculated Silent Start minutes, as the Agent Skill and worked example already do.
+- Aligned the Related methods, Conditional routing, License, and Contributing wording with the CORE and CASE Methods.
+- Contribution rules now require `SKILL.md` to match the README.
+
+### Fixed
+- The worked example's Atlas contract now runs until 31 October 2026, so it covers the Beacon migration that finishes on 20 October 2026.
+
 ## [2.0.0] - 2026-08-30
 
 ### Changed

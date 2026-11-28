@@ -40,7 +40,7 @@ Attendees:
 Duration: [minutes]
 Cost: [calculation and total in the declared currency]
 Pre-read: [substantive summary or link to substantive content]
-Silent Start: [first 30% for silent reading if anyone has not read; no talking until all have read]
+Silent Start: [first 30% and calculated minutes for silent reading if anyone has not read; no talking until all have read]
 Output: [concrete artifact or recorded action]
 Owner: [one named person]
 Deadline: [date and time, if time matters]
@@ -101,7 +101,7 @@ Cost: (15 / 60) × (180 + 160 + 150 + 130)
       = 0.25 × 620
       = 155 USD
 Pre-read:
-- The Atlas contract expires on 30 September 2026.
+- The Atlas contract expires on 31 October 2026.
 - Renew Atlas costs 28,000 USD for one year and requires no migration.
 - Atlas does not support the single sign-on control required by 1 November 2026.
 - Move to Beacon costs 32,000 USD for one year plus 4,000 USD for migration.
@@ -119,7 +119,7 @@ The example cost is the price of the meeting, not the price of either platform.
 ## Related methods
 
 - [CASE](https://github.com/oktoeight-com/oktoeight-case-method) structures a help, approval, or decision request when work is blocked.
-- [CORE](https://github.com/oktoeight-com/oktoeight-core-method) scopes and prioritizes a proposed project before execution.
+- [CORE](https://github.com/oktoeight-com/oktoeight-core-method) scopes, scores, and prioritizes a proposed project before work starts.
 
 ## Agent skill
 
@@ -129,8 +129,8 @@ This skill works alone. To combine methods, install the [CASE Method](https://gi
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for proposal requirements.
+See [CONTRIBUTING.md](CONTRIBUTING.md) to propose a change.
 
 ## License
 
-FAST is available under the [MIT License](LICENSE).
+The FAST Method is available under the [MIT License](LICENSE).
