@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
+A 1.2.0 meeting record becomes valid by naming one attendee as the Decider.
+
 ### Added
 - A required Decider in the record: one attendee who decides after hearing the others. The decision is not put to a vote or left to consensus, and attendees who disagree say so, then commit.
 - A rule for a meeting where a missing fact prevents the decision: record the missing fact, who supplies it in writing and by when, and when the Decider will decide in writing. Do not book another meeting on the same pre-read.
@@ -14,9 +16,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 ### Changed
 - The output now records the decision and its reason.
 - The worked example names Amina Solberg as the Decider.
-
-### Upgrade
-- A 1.2.0 meeting record becomes valid by naming one attendee as the Decider.
 
 ## [1.2.0] - 2026-11-28
 
