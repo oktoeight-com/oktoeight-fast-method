@@ -102,7 +102,7 @@ Do not schedule the meeting or finalize the meeting record when any of these con
 | An hourly rate is unknown and has no documented estimate with its basis. | Obtain an estimate in the declared currency, label it as an estimate, and record its basis. |
 | The cost is missing. | Record the rates and calculate the cost in the declared currency. |
 | The output is discussion notes. | Define the decision record or other concrete artifact that the meeting must produce. |
-| The Decider, owner, or deadline is missing, or the Decider is not an attendee. | Name each in writing before sending the invitation. |
+| The Decider, owner, or deadline is missing, or the Decider is not an attendee. | Name one attendee as the Decider, and record the owner and deadline in writing before sending the invitation. |
 | More than 7 attendees are required. | Collect wider input in writing, then limit the decision meeting to the essential 3 to 7 people. |
 | The decision needs more than 30 minutes. | Split it into smaller decisions or do more asynchronous preparation. |
 

@@ -6,7 +6,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
-A 1.2.0 meeting record becomes valid by naming one attendee as the Decider.
+To upgrade a 1.2.0 record, apply the requirements below.
 
 ### Added
 - A required Decider in the record: one attendee who decides after hearing the others. The decision is not put to a vote or left to consensus, and attendees who disagree say so, then commit.
