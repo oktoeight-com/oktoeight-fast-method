@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-11-28
+
 To upgrade a 1.2.0 record, apply the requirements below.
 
 ### Added
@@ -85,7 +87,8 @@ The CORE, CASE, and FAST Methods now share one version number. This release repl
 - Common Questions section addressing exclusion, silent starts, and general discussion.
 - Abbreviations section.
 
-[Unreleased]: https://github.com/oktoeight-com/oktoeight-fast-method/compare/v1.2.0...HEAD
+[Unreleased]: https://github.com/oktoeight-com/oktoeight-fast-method/compare/v1.3.0...HEAD
+[1.3.0]: https://github.com/oktoeight-com/oktoeight-fast-method/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/oktoeight-com/oktoeight-fast-method/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/oktoeight-com/oktoeight-fast-method/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/oktoeight-com/oktoeight-fast-method/compare/v0.2.0...v1.0.0
