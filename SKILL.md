@@ -9,7 +9,7 @@ description: Apply the FAST Method to test whether a meeting is needed and to va
 
 Use this skill when a user asks to validate, prepare, schedule, or draft a decision meeting for 3 to 7 people. Apply FAST only when the group must make or support one Yes/No decision or choose between named options.
 
-FAST uses written work first. A meeting is appropriate only when the group must make the defined choice synchronously.
+FAST uses written work first. A meeting is appropriate only when the group must make the defined decision synchronously.
 
 Do not apply FAST to:
 
