@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
+### Added
+- Every decision meeting names one Decider, who decides after hearing the attendees. FAST requires no vote and no consensus.
+- A rule for a meeting that does not decide: record the missing fact, who supplies it, and when the Decider will decide in writing, without booking another meeting on the same pre-read.
+- The pre-read must be readable within the Silent Start, and the output records the decision and its reason.
+
+### Changed
+- The worked example names Amina Solberg as the Decider.
+
 ## [1.2.0] - 2026-11-28
 
 The CORE, CASE, and FAST Methods now share one version number. This release replaces v2.0.0, which was withdrawn, and includes its changes.

@@ -12,6 +12,7 @@ Use FAST when all of these conditions are true:
 - The decision is Yes/No or a choice between named options.
 - A substantive pre-read gives attendees enough information to decide.
 - The meeting can finish in 15 minutes, or in no more than 30 minutes for conflict resolution or a complex decision.
+- One named attendee, the Decider, will make the decision.
 - The meeting will produce a concrete output with an owner and a deadline.
 
 FAST does not govern 1:1 meetings, social meetings, or creative workshops.
@@ -20,12 +21,14 @@ FAST does not govern 1:1 meetings, social meetings, or creative workshops.
 
 | Step | Rule |
 | --- | --- |
-| **F — Filter** | Invite only essential decision-makers and contributors. Include 3 to 7 people. Record each person's name, role, and hourly rate. Declare one currency code for all attendee rates and the meeting cost. |
-| **A — Agenda** | State one Yes/No decision or one choice between named options. Attach a substantive pre-read. |
+| **F — Filter** | Invite only essential decision-makers and contributors. Include 3 to 7 people. Name one attendee as the Decider. Record each person's name, role, and hourly rate. Declare one currency code for all attendee rates and the meeting cost. |
+| **A — Agenda** | State one Yes/No decision or one choice between named options. Attach a substantive pre-read that attendees can read within the Silent Start. |
 | **S — Shorten** | Use 15 minutes by default. Use up to 30 minutes only for conflict resolution or a complex decision. If the meeting needs more time, split the decision or do more asynchronous preparation. |
-| **T — Take Action** | Define the concrete output before the meeting. Record its owner and deadline. |
+| **T — Take Action** | Define the concrete output before the meeting. It records the decision and its reason. Record its owner and deadline. |
 
 If anyone has not read the pre-read, use the first 30% of the meeting for silent reading. Nobody talks until everyone has read it.
+
+The Decider decides after hearing the attendees. FAST requires no vote and no consensus. Attendees who disagree say so, then commit to the decision.
 
 ## Required record
 
@@ -37,6 +40,7 @@ Decision: [one Yes/No question or choice between named options]
 Currency: [one clear currency code for all attendee rates and the meeting cost]
 Attendees:
 - [name] | [role] | [hourly rate in the declared currency; label an estimate and state its basis]
+Decider: [one named attendee who decides after hearing the others]
 Duration: [minutes]
 Cost: [calculation and total in the declared currency]
 Pre-read: [substantive summary or link to substantive content]
@@ -57,12 +61,12 @@ Calculate cost as:
 1. Write the decision as one Yes/No question or one choice between named options.
 2. Prepare the pre-read. Include the relevant facts, options, trade-offs, and recommendation. An attendee must be able to understand the decision without a spoken briefing.
 3. Declare one clear currency code for all attendee hourly rates and the meeting cost. Do not default the currency.
-4. Select 3 to 7 essential attendees. Record each name, role, and hourly rate in the declared currency. For an unknown rate, require a documented estimate with its basis. Label the rate as an estimate. Do not invent it.
+4. Select 3 to 7 essential attendees and name one of them as the Decider. Record each name, role, and hourly rate in the declared currency. For an unknown rate, require a documented estimate with its basis. Label the rate as an estimate. Do not invent it.
 5. Set the duration. Use 15 minutes unless conflict resolution or a complex decision requires up to 30 minutes.
 6. Calculate and record the total meeting cost in the declared currency.
-7. Define the output, owner, and deadline before sending the invitation.
+7. Define the output, owner, and deadline before sending the invitation. The output records the decision and its reason.
 8. At the start, ask whether everyone has read the pre-read. If anyone has not, stop talking and use the first 30% for silent reading. Resume only when everyone has read it.
-9. Make the stated decision. Create the output and confirm its owner and deadline before the meeting ends.
+9. The Decider makes the stated decision after hearing the attendees. Create the output and confirm its owner and deadline before the meeting ends. If the Decider cannot decide, record the missing fact, who supplies it in writing and by when, and when the Decider will decide in writing. Do not book another meeting on the same pre-read.
 
 ## Refuse when
 
@@ -72,13 +76,13 @@ Do not schedule the meeting or finalize the meeting record when any of these con
 | --- | --- |
 | The goal is to discuss, align, sync, explore, or brainstorm. | Write the open question, collect comments, and narrow the work to one Yes/No or named-option decision. |
 | The group can make the decision in writing. | Circulate the pre-read and record the decision in writing. |
-| The pre-read is absent or does not contain enough information to decide. | Prepare and circulate the facts, options, trade-offs, and recommendation before booking time. |
+| The pre-read is absent, cannot be read within the Silent Start, or does not contain enough information to decide. | Prepare and circulate a short pre-read with the facts, options, trade-offs, and recommendation before booking time. |
 | The currency is missing. | Declare one clear currency code for all attendee hourly rates and the meeting cost. |
 | An attendee hourly rate or the meeting cost does not use the declared currency. | Restate every rate and the meeting cost in the declared currency before finalizing the record. |
 | An hourly rate is unknown and has no documented estimate with its basis. | Obtain an estimate in the declared currency, label it as an estimate, and record its basis. |
 | The cost is missing. | Record the rates and calculate the cost in the declared currency. |
 | The output is discussion notes. | Define the decision record or other concrete artifact that the meeting must produce. |
-| The owner or deadline is missing. | Assign both in writing before sending the invitation. |
+| The Decider, owner, or deadline is missing. | Name each in writing before sending the invitation. |
 | More than 7 attendees are required. | Collect wider input in writing, then limit the decision meeting to the essential 3 to 7 people. |
 | The decision needs more than 30 minutes. | Split it into smaller decisions or do more asynchronous preparation. |
 
@@ -97,6 +101,7 @@ Attendees:
 - Erik Lund | Security lead | 160 USD/hour (estimated; basis: Finance's loaded hourly cost for the Security Lead job level)
 - Maya Berg | Operations lead | 150 USD/hour
 - Noah Vik | Finance partner | 130 USD/hour
+Decider: Amina Solberg
 Duration: 15 minutes
 Cost: (15 / 60) × (180 + 160 + 150 + 130)
       = 0.25 × 620
