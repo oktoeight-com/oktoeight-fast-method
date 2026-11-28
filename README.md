@@ -2,7 +2,7 @@
 
 FAST prepares a decision meeting before anyone joins it. Use it to test whether synchronous time is necessary, limit the meeting to essential attendees, show its cost, and record what must happen next.
 
-FAST governs decision meetings of 3 to 7 people. Use written work first, then meet only when the group must choose between defined options.
+FAST governs decision meetings of 3 to 7 people. Use written work first. Meet only when the group must make the defined decision synchronously.
 
 ## Use FAST when
 
@@ -103,7 +103,7 @@ Cost: (15 / 60) × (180 + 160 + 150 + 130)
 Pre-read:
 - The Atlas contract expires on 31 October 2026.
 - Renew Atlas costs 28,000 USD for one year and requires no migration.
-- Atlas can meet the single sign-on control required by 1 November 2026 only through the existing identity gateway.
+- Atlas can meet the single sign-on control required by 1 November 2026 only through the existing identity gateway, which adds a second system that must stay available for sign-on.
 - Move to Beacon costs 32,000 USD for one year plus 4,000 USD for migration.
 - Beacon supports the control directly. Migration will use 40 engineering hours and can finish by 20 October 2026.
 - The approved budget covers either option. Beacon costs 8,000 USD more in the first year.
