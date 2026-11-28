@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
+### Added
+- A refusal condition for a decision the group can make in writing. The asynchronous alternative is to circulate the pre-read and record the decision in writing.
+- The worked example's pre-read now states why written review did not settle the choice.
+
 ### Changed
 - Moved the Cost calculation and Silent Start sections before the Procedure in the Agent Skill, as CORE and CASE define their rules before their procedures.
 - The README record template now matches the Agent Skill: it gives a Title placeholder and asks for the calculated Silent Start minutes.

@@ -91,6 +91,7 @@ Do not schedule the meeting or finalize the meeting record when any of these con
 | Condition | Required asynchronous alternative |
 | --- | --- |
 | The goal is to discuss, align, sync, explore, or brainstorm. | Write the open question, collect comments, and narrow the work to one Yes/No or named-option decision. |
+| The group can make the decision in writing. | Circulate the pre-read and record the decision in writing. |
 | The pre-read is absent or does not contain enough information to decide. | Prepare and circulate the facts, options, trade-offs, and recommendation before booking time. |
 | The currency is missing. | Declare one clear currency code for all attendee hourly rates and the meeting cost. |
 | An attendee hourly rate or the meeting cost does not use the declared currency. | Restate every rate and the meeting cost in the declared currency before finalizing the record. |

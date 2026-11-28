@@ -71,6 +71,7 @@ Do not schedule the meeting or finalize the meeting record when any of these con
 | Condition | Asynchronous alternative |
 | --- | --- |
 | The goal is to discuss, align, sync, explore, or brainstorm. | Write the open question, collect comments, and narrow the work to one Yes/No or named-option decision. |
+| The group can make the decision in writing. | Circulate the pre-read and record the decision in writing. |
 | The pre-read is absent or does not contain enough information to decide. | Prepare and circulate the facts, options, trade-offs, and recommendation before booking time. |
 | The currency is missing. | Declare one clear currency code for all attendee hourly rates and the meeting cost. |
 | An attendee hourly rate or the meeting cost does not use the declared currency. | Restate every rate and the meeting cost in the declared currency before finalizing the record. |
@@ -107,6 +108,7 @@ Pre-read:
 - Move to Beacon costs 32,000 USD for one year plus 4,000 USD for migration.
 - Beacon supports the control directly. Migration will use 40 engineering hours and can finish by 20 October 2026.
 - The approved budget covers either option. Beacon costs 8,000 USD more in the first year.
+- Written review did not settle the choice: Finance prefers Renew Atlas for its lower cost, and Security prefers Move to Beacon. Another written round would miss the 2 September 2026 procurement deadline.
 - Recommendation: Move to Beacon to remove the identity gateway dependency. Accept the higher first-year cost and migration work.
 Silent Start: If anyone has not read, use the first 4.5 minutes for silent reading. No talking until everyone has read.
 Output: Procurement record updated with the selected platform and the reason for the decision.
