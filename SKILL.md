@@ -1,6 +1,6 @@
 ---
 name: oktoeight-fast-method
-description: Apply the FAST Method to validate and prepare decision meetings for 3 to 7 people, including attendee filtering, pre-read, duration, cost, Silent Start, output, owner, deadline, and refusal alternatives. Use when a group must make one Yes/No decision or choose between named options.
+description: Apply the FAST Method to test whether a meeting is needed and to validate and prepare decision meetings for 3 to 7 people, including attendee filtering, pre-read, duration, cost, Silent Start, output, owner, deadline, and refusal alternatives. Use when a group must make one Yes/No decision or choose between named options.
 ---
 
 # FAST Method
@@ -77,7 +77,7 @@ Nobody talks until everyone has read the pre-read. For a 15-minute meeting, the 
 4. Declare one clear currency code for all attendee hourly rates and the meeting cost. Do not default the currency.
 5. Select only the essential attendees. Include 3 to 7 people and record each name, role, and hourly rate in the declared currency. For an unknown rate, require a documented estimate with its basis. Label the rate as an estimate. Do not invent it.
 6. Set the duration to 15 minutes unless conflict resolution or a complex decision requires more time. Never exceed 30 minutes. If more time is needed, split the decision or require more asynchronous preparation.
-7. Calculate the meeting cost in the declared currency as specified below.
+7. Calculate the meeting cost in the declared currency as specified in Cost calculation.
 8. Define the concrete output, one owner, and a deadline before any invitation is sent.
 9. Run every refusal check. If one or more checks fail, follow the refusal behavior instead of producing the meeting record.
 10. If all checks pass, produce exactly one complete meeting record in the output format below.
@@ -119,7 +119,7 @@ Pre-read: [substantive summary or link to substantive content]
 Silent Start: [first 30% and calculated minutes for silent reading if anyone has not read; no talking until all have read]
 Output: [concrete artifact or recorded action]
 Owner: [one named person]
-Deadline: [date and time, if time matters]
+Deadline: [date, and time of day when it matters]
 ```
 
 Do not replace required fields with placeholders in the final record. Do not claim the meeting is ready until the decision, attendee count, declared currency, hourly rates, duration, cost, substantive pre-read, output, owner, and deadline all pass the checks.
@@ -130,7 +130,7 @@ FAST is complete without any other skill. Never require a sibling skill to prepa
 
 Route work to another installed Oktoeight skill only when its method fits the user's need better:
 
-- If the user needs to structure a help, approval, or decision request because work is blocked, use `oktoeight-case-method`.
+- If the user needs to structure a help, approval, or decision request because a concrete blocker exists, use `oktoeight-case-method`.
 - If the user needs to scope, score, or prioritize a proposed project, use `oktoeight-core-method`.
 
 If the better-fitting skill is not installed, do not pretend to run it or invent its output. Complete the FAST work that is in scope. Otherwise, explain why FAST does not apply and name the better-fitting method.

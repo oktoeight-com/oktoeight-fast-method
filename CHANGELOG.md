@@ -8,12 +8,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ### Changed
 - Moved the Cost calculation and Silent Start sections before the Procedure in the Agent Skill, as CORE and CASE define their rules before their procedures.
-- The README record template now asks for the calculated Silent Start minutes, as the Agent Skill and worked example already do.
+- The README record template now matches the Agent Skill: it gives a Title placeholder and asks for the calculated Silent Start minutes.
+- The Deadline placeholder no longer reads as optional.
+- The Agent Skill description now says that FAST tests whether a meeting is needed.
+- The framework labels use the same `F — Filter` form as CASE.
 - Aligned the Related methods, Conditional routing, License, and Contributing wording with the CORE and CASE Methods.
 - Contribution rules now require `SKILL.md` to match the README.
 
 ### Fixed
 - The worked example's Atlas contract now runs until 31 October 2026, so it covers the Beacon migration that finishes on 20 October 2026.
+- The worked example now offers two viable options: Atlas can meet the single sign-on requirement through an identity gateway, and Beacon supports it directly.
 
 ## [2.0.0] - 2026-08-30
 

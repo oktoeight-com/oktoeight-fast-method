@@ -20,10 +20,10 @@ FAST does not govern 1:1 meetings, social meetings, or creative workshops.
 
 | Step | Rule |
 | --- | --- |
-| **F: Filter** | Invite only essential decision-makers and contributors. Include 3 to 7 people. Record each person's name, role, and hourly rate. Declare one currency code for all attendee rates and the meeting cost. |
-| **A: Agenda** | State one Yes/No decision or one choice between named options. Attach a substantive pre-read. |
-| **S: Shorten** | Use 15 minutes by default. Use up to 30 minutes only for conflict resolution or a complex decision. If the meeting needs more time, split the decision or do more asynchronous preparation. |
-| **T: Take Action** | Define the concrete output before the meeting. Record its owner and deadline. |
+| **F — Filter** | Invite only essential decision-makers and contributors. Include 3 to 7 people. Record each person's name, role, and hourly rate. Declare one currency code for all attendee rates and the meeting cost. |
+| **A — Agenda** | State one Yes/No decision or one choice between named options. Attach a substantive pre-read. |
+| **S — Shorten** | Use 15 minutes by default. Use up to 30 minutes only for conflict resolution or a complex decision. If the meeting needs more time, split the decision or do more asynchronous preparation. |
+| **T — Take Action** | Define the concrete output before the meeting. Record its owner and deadline. |
 
 If anyone has not read the pre-read, use the first 30% of the meeting for silent reading. Nobody talks until everyone has read it.
 
@@ -32,7 +32,7 @@ If anyone has not read the pre-read, use the first 30% of the meeting for silent
 Complete this record before sending an invitation:
 
 ```text
-Title:
+Title: [meeting title]
 Decision: [one Yes/No question or choice between named options]
 Currency: [one clear currency code for all attendee rates and the meeting cost]
 Attendees:
@@ -43,7 +43,7 @@ Pre-read: [substantive summary or link to substantive content]
 Silent Start: [first 30% and calculated minutes for silent reading if anyone has not read; no talking until all have read]
 Output: [concrete artifact or recorded action]
 Owner: [one named person]
-Deadline: [date and time, if time matters]
+Deadline: [date, and time of day when it matters]
 ```
 
 Do not default the currency or an hourly rate. If an hourly rate is unknown, require a documented estimate in the declared currency. Label the rate as an estimate and state its basis. Do not invent the estimate or its basis.
@@ -103,11 +103,11 @@ Cost: (15 / 60) × (180 + 160 + 150 + 130)
 Pre-read:
 - The Atlas contract expires on 31 October 2026.
 - Renew Atlas costs 28,000 USD for one year and requires no migration.
-- Atlas does not support the single sign-on control required by 1 November 2026.
+- Atlas can meet the single sign-on control required by 1 November 2026 only through the existing identity gateway.
 - Move to Beacon costs 32,000 USD for one year plus 4,000 USD for migration.
-- Beacon supports the required control. Migration will use 40 engineering hours and can finish by 20 October 2026.
+- Beacon supports the control directly. Migration will use 40 engineering hours and can finish by 20 October 2026.
 - The approved budget covers either option. Beacon costs 8,000 USD more in the first year.
-- Recommendation: Move to Beacon because it meets the required control before the deadline. Accept the higher first-year cost and migration work.
+- Recommendation: Move to Beacon to remove the identity gateway dependency. Accept the higher first-year cost and migration work.
 Silent Start: If anyone has not read, use the first 4.5 minutes for silent reading. No talking until everyone has read.
 Output: Procurement record updated with the selected platform and the reason for the decision.
 Owner: Amina Solberg
@@ -118,7 +118,7 @@ The example cost is the price of the meeting, not the price of either platform.
 
 ## Related methods
 
-- [CASE](https://github.com/oktoeight-com/oktoeight-case-method) structures a help, approval, or decision request when work is blocked.
+- [CASE](https://github.com/oktoeight-com/oktoeight-case-method) structures a help, approval, or decision request when a concrete blocker exists.
 - [CORE](https://github.com/oktoeight-com/oktoeight-core-method) scopes, scores, and prioritizes a proposed project before work starts.
 
 ## Agent skill
