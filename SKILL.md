@@ -7,7 +7,7 @@ description: Apply the FAST Method to test whether a meeting is needed and to va
 
 ## Invocation and scope
 
-Use this skill when a user asks to validate, prepare, schedule, or draft a decision meeting for 3 to 7 people. Apply FAST only when the group must make or support one Yes/No decision or choose between named options, and one named attendee, the Decider, makes the decision.
+Use this skill when a user asks to validate, prepare, schedule, or draft a decision meeting for 3 to 7 people. Apply FAST only when the group must make or support one Yes/No decision or choose between named options, and one named attendee, the Decider, makes the decision. FAST stands for Filter, Agenda, Shorten, and Take Action.
 
 FAST uses written work first. A meeting is appropriate only when the group must make the defined decision synchronously.
 

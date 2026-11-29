@@ -19,12 +19,14 @@ FAST does not govern 1:1 meetings, social meetings, or creative workshops.
 
 ## The FAST framework
 
+FAST stands for Filter, Agenda, Shorten, and Take Action.
+
 | Step | Rule |
 | --- | --- |
-| **F — Filter** | Invite only the Decider and essential contributors. Include 3 to 7 people. Name one attendee as the Decider. Record each person's name, role, and hourly rate. Declare one currency code for all attendee rates and the meeting cost. |
-| **A — Agenda** | State one Yes/No decision or one choice between named options. Attach a substantive pre-read that attendees can read within the Silent Start. |
-| **S — Shorten** | Use 15 minutes by default. Use up to 30 minutes only for conflict resolution or a complex decision. If the meeting needs more time, split the decision or do more asynchronous preparation. |
-| **T — Take Action** | Define the concrete output before the meeting. It records the decision and its reason. Record its owner and deadline. |
+| **F**ilter | Invite only the Decider and essential contributors. Include 3 to 7 people. Name one attendee as the Decider. Record each person's name, role, and hourly rate. Declare one currency code for all attendee rates and the meeting cost. |
+| **A**genda | State one Yes/No decision or one choice between named options. Attach a substantive pre-read that attendees can read within the Silent Start. |
+| **S**horten | Use 15 minutes by default. Use up to 30 minutes only for conflict resolution or a complex decision. If the meeting needs more time, split the decision or do more asynchronous preparation. |
+| **T**ake Action | Define the concrete output before the meeting. It records the decision and its reason. Record its owner and deadline. |
 
 If anyone has not read the pre-read, use the first 30% of the meeting, the Silent Start, for silent reading. Nobody talks until everyone has read it.
 
